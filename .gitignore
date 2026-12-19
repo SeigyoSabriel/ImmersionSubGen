@@ -1,0 +1,5 @@
+.venv/
+Temp/
+Processed/
+__pycache__/
+*.pyc
