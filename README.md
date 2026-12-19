@@ -20,12 +20,18 @@ GUI automation for the manual `yt-dlp` + `SubPlz` workflow:
 1. Install Python 3.11 if you don't have it: <https://www.python.org/downloads/>
 2. Install Node.js 22+ if you don't have it: <https://nodejs.org/>
 3. Install ffmpeg if you don't have it, e.g. `winget install Gyan.FFmpeg`
-4. Double-click **`setup.bat`** (or run it in a terminal).
+4. Run the setup script for your platform:
+   - **Windows:** double-click **`setup.bat`** (or run it in a terminal)
+   - **macOS / Linux:** `./setup.sh`
+
    It creates `.venv` with Python 3.11 and installs `yt-dlp` + SubPlz (from GitHub) into it.
 
 ## Usage
 
-Double-click **`run.bat`** (or run `.venv\Scripts\pythonw.exe youtube_subtitles_gui.py`).
+Start the GUI:
+
+- **Windows:** double-click **`run.bat`**
+- **macOS / Linux:** `./run.sh`
 
 - Paste the YouTube URL, pick a model (`turbo`, `large-v3`, `large-v3-turbo`, `small`, `tiny`)
 - **Transcribe** runs the whole pipeline; all output is streamed into the log pane
@@ -37,8 +43,8 @@ Double-click **`run.bat`** (or run `.venv\Scripts\pythonw.exe youtube_subtitles_
 ```
 .
 ├── youtube_subtitles_gui.py   # the GUI
-├── setup.bat                  # one-time environment setup (.venv + yt-dlp + SubPlz)
-├── run.bat                    # starts the GUI from .venv
+├── setup.bat / setup.sh        # one-time environment setup (.venv + yt-dlp + SubPlz)
+├── run.bat  / run.sh           # starts the GUI from .venv
 ├── Temp\                      # working directory (m4a in, srt out) - auto-created
 └── Processed\                 # finished .srt files land here
 ```
