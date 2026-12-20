@@ -57,3 +57,4 @@ Start the GUI:
 - If a subtitle file with the same name already exists in `Processed/`, it is replaced.
 - The first run of each SubPlz model downloads the whisper model into the Hugging Face
   cache (`%USERPROFILE%\.cache\huggingface`) - that part can take a while.
+- If run.sh fails to start on Mac/Linux, run `brew install python-tk@3.11`
