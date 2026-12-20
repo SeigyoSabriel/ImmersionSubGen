@@ -1,5 +1,7 @@
 # YouTube Subtitle Downloader & Transcriber
 
+<img width="782" height="592" alt="image" src="https://github.com/user-attachments/assets/4cc45f71-0735-436f-a9aa-533e92b370e2" />
+
 GUI automation for the manual `yt-dlp` + `SubPlz` workflow:
 
 1. Download the video audio as `m4a` with **yt-dlp** (using the `ejs:github` remote component, JS runtime `node`)
